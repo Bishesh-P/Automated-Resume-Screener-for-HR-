@@ -1,0 +1,5 @@
+score,train_spearman,train_ndcg,test_spearman,test_ndcg
+random,0.004,0.722,0.02,0.753
+tfidf,0.301,0.841,0.206,0.81
+semantic (mean-pooled),0.349,0.858,0.286,0.854
+semantic (max-sim),0.33,0.859,0.272,0.84

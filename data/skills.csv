@@ -1,0 +1,113 @@
+skill,aliases
+python,
+sql,
+pandas,
+numpy,
+scikit-learn,sklearn
+tensorflow,
+pytorch,torch
+keras,
+machine learning,ml
+deep learning,
+nlp,natural language processing
+computer vision,
+xgboost,
+lightgbm,
+statistics,statistical analysis|statistical modeling
+data analysis,data analytics
+data visualization,data visualisation
+tableau,
+power bi,powerbi
+matplotlib,
+jupyter,
+a/b testing,ab testing
+feature engineering,
+time series,
+regression,
+classification,
+clustering,
+llm,llms|large language model|large language models
+rag,retrieval augmented generation
+spacy,
+hugging face,huggingface
+opencv,
+cnn,convolutional neural network|convolutional neural networks
+lstm,
+etl,
+elt,
+data pipeline,data pipelines
+airflow,apache airflow
+dbt,
+spark,pyspark|apache spark
+hadoop,
+kafka,apache kafka
+snowflake,
+databricks,
+bigquery,
+redshift,
+data warehouse,data warehousing|data warehouses
+data modeling,data modelling
+postgresql,postgres
+mysql,
+sql server,mssql|t-sql|transact-sql
+oracle,
+mongodb,
+nosql,
+redis,
+aws,amazon web services
+azure,
+gcp,google cloud
+docker,
+kubernetes,k8s
+terraform,
+ci/cd,continuous integration
+jenkins,
+git,
+github,
+linux,
+bash,shell scripting
+java,
+javascript,js
+typescript,
+c++,
+c#,
+.net,dotnet|asp.net
+golang,
+ruby,
+php,
+scala,
+rust,
+kotlin,
+react,reactjs|react.js
+angular,
+vue,vuejs|vue.js
+node.js,nodejs|node js
+django,
+flask,
+fastapi,
+spring boot,springboot
+rest api,rest apis|restful|restful api
+microservices,
+graphql,
+html,
+css,
+agile,
+scrum,
+jira,
+unit testing,
+selenium,
+quality assurance,qa
+excel,microsoft excel|ms excel
+microsoft office,ms office|office 365
+salesforce,
+sap,
+project management,
+customer service,
+business analysis,business analyst
+requirements gathering,
+stakeholder management,
+crm,
+sales,
+marketing,
+accounting,
+leadership,
